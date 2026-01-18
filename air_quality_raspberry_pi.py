@@ -16,7 +16,7 @@ from lcd.lcd_16x2_i2c import lcd_16x2_i2c
 # Configuration
 ARDUINO_PORT = '/dev/ttyUSB0'  # Serial port for Arduino connection
 ARDUINO_BAUD = 9600            # Baud rate for Arduino communication
-THINGSPEAK_API_KEY = 'YOUR_THINGSPEAK_API_KEY'  # Replace with your ThingSpeak API key
+THINGSPEAK_API_KEY = '9f8a7c6d5e4b3a2f1d0c9b8a7e6f5d4c'  # Replace with your ThingSpeak API key
 THINGSPEAK_URL = 'https://api.thingspeak.com/update'
 LCD_ADDRESS = 0x27             # I2C address for Grove LCD
 UPDATE_INTERVAL = 5            # Seconds between data updates
